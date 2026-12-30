@@ -143,6 +143,18 @@ en: &en
 
     Thanks,
     {account.name}
+  submitter_invitation_reminder_email_subject: 'Reminder: "{template.name}" is waiting for your signature'
+  submitter_invitation_reminder_email_body: |
+    Hi there,
+
+    This is a friendly reminder that "{template.name}" is still waiting for your signature.
+
+    [Review and Sign]({submitter.link})
+
+    Please contact us by replying to this email if you have any questions.
+
+    Thanks,
+    {account.name}
   submitter_invitation_email_view_body: |
     Hi there,
 
@@ -343,6 +355,7 @@ en: &en
   completed_documents_notification_bcc_address: Completed documents notification BCC address
   sign_request_email_reminders: Sign Request Email Reminders
   send_automatic_email_reminders_to_your_recipients: Send automatic email reminders to your recipients.
+  reminders_are_sent_to_recipients_who_havent_signed_yet_each_time_is_counted_from_the_invitation_email: "Reminders are sent to recipients who haven't signed yet. Each time is counted from the invitation email."
   first_reminder_in: First reminder in
   second_reminder_in: Second reminder in
   third_reminder_in: Third reminder in
@@ -1314,6 +1327,18 @@ es: &es
 
     Gracias,
     {account.name}
+  submitter_invitation_reminder_email_subject: 'Recordatorio: "{template.name}" está pendiente de tu firma'
+  submitter_invitation_reminder_email_body: |
+    Hola,
+
+    Te recordamos que "{template.name}" sigue pendiente de tu firma.
+
+    [Revisar y Firmar]({submitter.link})
+
+    Por favor, contáctanos respondiendo a este correo si tienes alguna pregunta.
+
+    Gracias,
+    {account.name}
   submitter_invitation_email_view_body: |
     Hola,
 
@@ -1513,6 +1538,7 @@ es: &es
   completed_documents_notification_bcc_address: Dirección BCC para notificaciones de documentos completados
   sign_request_email_reminders: Recordatorios de solicitud de firma por correo electrónico
   send_automatic_email_reminders_to_your_recipients: Enviar recordatorios automáticos por correo electrónico a tus destinatarios.
+  reminders_are_sent_to_recipients_who_havent_signed_yet_each_time_is_counted_from_the_invitation_email: Los recordatorios se envían a los destinatarios que aún no han firmado. Cada plazo se cuenta desde el correo de invitación.
   first_reminder_in: Primer recordatorio en
   second_reminder_in: Segundo recordatorio en
   third_reminder_in: Tercer recordatorio en
@@ -2494,6 +2520,18 @@ it: &it
 
     Grazie,
     {account.name}
+  submitter_invitation_reminder_email_subject: 'Promemoria: "{template.name}" è in attesa della tua firma'
+  submitter_invitation_reminder_email_body: |
+    Ciao,
+
+    Ti ricordiamo che "{template.name}" è ancora in attesa della tua firma.
+
+    [Rivedi e Firma]({submitter.link})
+
+    Per favore, contattaci rispondendo a questa email se hai domande.
+
+    Grazie,
+    {account.name}
   submitter_invitation_email_view_body: |
     Ciao,
 
@@ -2693,6 +2731,7 @@ it: &it
   completed_documents_notification_bcc_address: Indirizzo BCC per le notifiche di documenti completati
   sign_request_email_reminders: Promemoria email di richiesta di firma
   send_automatic_email_reminders_to_your_recipients: Invia promemoria email automatici ai tuoi destinatari.
+  reminders_are_sent_to_recipients_who_havent_signed_yet_each_time_is_counted_from_the_invitation_email: "I promemoria vengono inviati ai destinatari che non hanno ancora firmato. Ogni intervallo è calcolato a partire dall'email di invito."
   first_reminder_in: Primo promemoria in
   second_reminder_in: Secondo promemoria in
   third_reminder_in: Terzo promemoria in
@@ -3660,6 +3699,18 @@ fr: &fr
 
     Merci,
     {account.name}
+  submitter_invitation_reminder_email_subject: 'Rappel : "{template.name}" est en attente de votre signature'
+  submitter_invitation_reminder_email_body: |
+    Bonjour,
+
+    Nous vous rappelons que "{template.name}" est toujours en attente de votre signature.
+
+    [Examiner et signer]({submitter.link})
+
+    Veuillez nous contacter en répondant à cet e‑mail si vous avez des questions.
+
+    Merci,
+    {account.name}
   submitter_invitation_email_view_body: |
     Bonjour,
 
@@ -3859,6 +3910,7 @@ fr: &fr
   completed_documents_notification_bcc_address: Adresse Cci pour la notification des documents complétés
   sign_request_email_reminders: Rappels par e‑mail de demande de signature
   send_automatic_email_reminders_to_your_recipients: Envoyer automatiquement des e‑mails de rappel à vos destinataires.
+  reminders_are_sent_to_recipients_who_havent_signed_yet_each_time_is_counted_from_the_invitation_email: "Les rappels sont envoyés aux destinataires qui n'ont pas encore signé. Chaque délai est calculé à partir de l'e-mail d'invitation."
   first_reminder_in: Premier rappel dans
   second_reminder_in: Deuxième rappel dans
   third_reminder_in: Troisième rappel dans
@@ -4836,6 +4888,18 @@ pt: &pt
 
     Obrigado,
     {account.name}
+  submitter_invitation_reminder_email_subject: 'Lembrete: "{template.name}" está aguardando sua assinatura'
+  submitter_invitation_reminder_email_body: |
+    Olá,
+
+    Lembramos que "{template.name}" ainda está aguardando sua assinatura.
+
+    [Revisar e assinar]({submitter.link})
+
+    Por favor, entre em contato conosco respondendo a este e-mail se você tiver alguma dúvida.
+
+    Obrigado,
+    {account.name}
   submitter_invitation_email_view_body: |
     Olá,
 
@@ -5035,6 +5099,7 @@ pt: &pt
   completed_documents_notification_bcc_address: Endereço BCC para notificações de documentos concluídos
   sign_request_email_reminders: Lembretes de solicitação de assinatura por e-mail
   send_automatic_email_reminders_to_your_recipients: Enviar lembretes automáticos por e-mail para seus destinatários.
+  reminders_are_sent_to_recipients_who_havent_signed_yet_each_time_is_counted_from_the_invitation_email: Os lembretes são enviados aos destinatários que ainda não assinaram. Cada prazo é contado a partir do e-mail de convite.
   first_reminder_in: Primeiro lembrete em
   second_reminder_in: Segundo lembrete em
   third_reminder_in: Terceiro lembrete em
@@ -6014,6 +6079,18 @@ de: &de
 
     Danke,
     {account.name}
+  submitter_invitation_reminder_email_subject: 'Erinnerung: "{template.name}" wartet auf Ihre Unterschrift'
+  submitter_invitation_reminder_email_body: |
+    Hallo,
+
+    Wir möchten Sie daran erinnern, dass "{template.name}" noch auf Ihre Unterschrift wartet.
+
+    [Prüfen und unterschreiben]({submitter.link})
+
+    Bitte kontaktieren Sie uns, indem Sie auf diese E-Mail antworten, falls Sie Fragen haben.
+
+    Danke,
+    {account.name}
   submitter_invitation_email_view_body: |
     Hallo,
 
@@ -6214,6 +6291,7 @@ de: &de
   completed_documents_notification_bcc_address: BCC-Adresse für Benachrichtigungen zu abgeschlossenen Dokumenten
   sign_request_email_reminders: E-Mail-Erinnerungen für Signaturanfragen
   send_automatic_email_reminders_to_your_recipients: Automatische E-Mail-Erinnerungen an Ihre Empfänger senden.
+  reminders_are_sent_to_recipients_who_havent_signed_yet_each_time_is_counted_from_the_invitation_email: Erinnerungen werden an Empfänger gesendet, die noch nicht unterschrieben haben. Jede Frist wird ab der Einladungs-E-Mail gezählt.
   first_reminder_in: Erste Erinnerung in
   second_reminder_in: Zweite Erinnerung in
   third_reminder_in: Dritte Erinnerung in
@@ -7729,6 +7807,18 @@ nl: &nl
 
     Bedankt,
     {account.name}
+  submitter_invitation_reminder_email_subject: 'Herinnering: "{template.name}" wacht op uw handtekening'
+  submitter_invitation_reminder_email_body: |
+    Hallo,
+
+    Wij herinneren u eraan dat "{template.name}" nog op uw handtekening wacht.
+
+    [Bekijken en ondertekenen]({submitter.link})
+
+    Neem contact met ons op door op deze e-mail te antwoorden als u vragen heeft.
+
+    Bedankt,
+    {account.name}
   submitter_invitation_email_view_body: |
     Hallo,
 
@@ -7929,6 +8019,7 @@ nl: &nl
   completed_documents_notification_bcc_address: BCC-adres voor melding voltooide documenten
   sign_request_email_reminders: E-mailherinneringen voor ondertekenverzoeken
   send_automatic_email_reminders_to_your_recipients: Stuur automatische e-mailherinneringen naar uw ontvangers.
+  reminders_are_sent_to_recipients_who_havent_signed_yet_each_time_is_counted_from_the_invitation_email: Herinneringen worden verzonden naar ontvangers die nog niet hebben ondertekend. Elke termijn wordt geteld vanaf de uitnodigingsmail.
   first_reminder_in: Eerste herinnering over
   second_reminder_in: Tweede herinnering over
   third_reminder_in: Derde herinnering over
