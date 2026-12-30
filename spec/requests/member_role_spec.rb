@@ -315,7 +315,7 @@ describe 'Member role' do
 
     it 'denies admin settings' do
       %w[/settings/account /settings/users /settings/users/archived /settings/email /settings/storage /settings/esign
-         /settings/sso /settings/sms /settings/webhooks /settings/api /settings/mcp /settings/notifications
+         /settings/webhooks /settings/api /settings/mcp /settings/notifications
          /settings/personalization /users/new].each do |path|
         get path
         expect_denied

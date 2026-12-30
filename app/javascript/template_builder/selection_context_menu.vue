@@ -197,7 +197,7 @@ export default {
     ConditionsModal: defineAsyncComponent(() => import(/* webpackChunkName: "builder-components" */ './conditions_modal')),
     ContextSubmenu
   },
-  inject: ['t', 'save', 'selectedAreasRef', 'getFieldTypeIndex', 'withConditions', 'nativePlatform'],
+  inject: ['t', 'save', 'selectedAreasRef', 'getFieldTypeIndex', 'withConditions'],
   props: {
     contextMenu: {
       type: Object,
@@ -276,7 +276,7 @@ export default {
       return true
     },
     showCondition () {
-      return this.withCondition && (this.withConditions || !this.nativePlatform)
+      return this.withCondition && this.withConditions
     },
     fieldNames: FieldType.computed.fieldNames,
     fieldLabels: FieldType.computed.fieldLabels
