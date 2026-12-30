@@ -40,13 +40,15 @@
         <% end %>
       </native-menu-action>
     </li>
-    <li class="flex">
-      <native-menu-action data-icon="user" data-label="<%= t('author') %>" class="grid-cols-1 p-0">
-        <%= link_to submissions_filter_path('author', query_params.merge(path: url_for)), class: 'flex items-center gap-2 px-4 py-2', data: { turbo_frame: 'modal', native_modal: 'medium' } do %>
-          <%= svg_icon('user', class: 'w-5 h-5 flex-shrink-0 stroke-2') %>
-          <span><%= t('author') %></span>
-        <% end %>
-      </native-menu-action>
-    </li>
+    <% if can?(:index, User) %>
+      <li class="flex">
+        <native-menu-action data-icon="user" data-label="<%= t('author') %>" class="grid-cols-1 p-0">
+          <%= link_to submissions_filter_path('author', query_params.merge(path: url_for)), class: 'flex items-center gap-2 px-4 py-2', data: { turbo_frame: 'modal', native_modal: 'medium' } do %>
+            <%= svg_icon('user', class: 'w-5 h-5 flex-shrink-0 stroke-2') %>
+            <span><%= t('author') %></span>
+          <% end %>
+        </native-menu-action>
+      </li>
+    <% end %>
   </ul>
 </native-menu>

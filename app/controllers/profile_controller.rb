@@ -34,7 +34,12 @@ class ProfileController < ApplicationController
   private
 
   def contact_params
-    params.require(:user).permit(:first_name, :last_name, :email)
+    permitted_params = %i[first_name last_name]
+
+    # A matching email lets signed-in users skip signer verification, so only admins can change emails.
+    permitted_params << :email if can?(:index, User)
+
+    params.require(:user).permit(permitted_params)
   end
 
   def password_params

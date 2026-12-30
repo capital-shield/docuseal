@@ -148,4 +148,4 @@
     <%= view_archived_html %>
   </div>
 <% end %>
-<%= render 'shared/app_tour', type: 'template', next_page_path: settings_account_path(params.permit(:tour)) %>
+<%= render 'shared/app_tour', type: 'template', next_page_path: can?(:read, current_account) ? settings_account_path(params.permit(:tour)) : settings_profile_index_path %>

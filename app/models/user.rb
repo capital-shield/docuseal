@@ -49,8 +49,12 @@
 #
 class User < ApplicationRecord
   ROLES = [
-    ADMIN_ROLE = 'admin'
+    ADMIN_ROLE = 'admin',
+    MEMBER_ROLE = 'member'
   ].freeze
+
+  # Any role not listed here gets member access, so an unknown role never grants admin permissions.
+  FULL_ACCESS_ROLES = [ADMIN_ROLE, 'superadmin', 'integration'].freeze
 
   EMAIL_REGEXP = /[^@;,<>\s]+@[^@;,<>\s]+/
 
@@ -89,6 +93,10 @@ class User < ApplicationRecord
 
   def active_for_authentication?
     super && !archived_at? && !account.archived_at?
+  end
+
+  def full_access?
+    FULL_ACCESS_ROLES.include?(role)
   end
 
   def remember_me

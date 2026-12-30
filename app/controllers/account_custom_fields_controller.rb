@@ -5,6 +5,7 @@ class AccountCustomFieldsController < ApplicationController
 
   def create
     authorize!(:create, Template)
+    authorize!(:manage, @account_config)
 
     @account_config.update!(account_config_params)
 

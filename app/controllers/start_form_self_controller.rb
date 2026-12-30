@@ -20,6 +20,8 @@ class StartFormSelfController < ApplicationController
         @submitter, @template, ip: request.remote_ip, user_agent: request.user_agent, source: :self
       )
 
+      @submitter.submission.created_by_user = current_user
+
       Submissions::AssignDefinedSubmitters.call(@submitter.submission)
     else
       @submitter.assign_attributes(ip: request.remote_ip, ua: request.user_agent)
