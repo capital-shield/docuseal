@@ -27,7 +27,7 @@ class DashboardController < ApplicationController
 
   def maybe_redirect_mfa_setup
     return unless signed_in?
-    return if current_user.otp_required_for_login
+    return if current_user.otp_required_for_login || current_user.entra_only?
 
     return if !current_user.otp_required_for_login && !AccountConfig.exists?(value: true,
                                                                              account_id: current_user.account_id,

@@ -3,6 +3,9 @@
 require 'spec_helper'
 ENV['RAILS_ENV'] ||= 'test'
 ENV['TZ'] ||= 'UTC'
+ENV['ENTRA_TENANT_ID'] = '11111111-1111-1111-1111-111111111111'
+ENV['ENTRA_CLIENT_ID'] = '22222222-2222-2222-2222-222222222222'
+ENV['ENTRA_CLIENT_SECRET'] = 'entra-client-secret'
 require_relative '../config/environment'
 abort('The Rails environment is running in production mode!') if Rails.env.production?
 require 'rspec/rails'

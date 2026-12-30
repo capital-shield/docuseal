@@ -217,6 +217,8 @@ en: &en
   sign_in: Sign In
   signing_in: Signing In
   sign_in_with_microsoft: Sign in with Microsoft
+  unable_to_sign_in_with_microsoft_please_try_again: "Unable to sign in with Microsoft. Please try again."
+  your_microsoft_account_does_not_have_access_please_contact_your_administrator: "Your Microsoft account doesn't have access. Please contact your administrator."
   sign_in_with_google: Sign in with Google
   forgot_your_password_: Forgot your password?
   create_free_account: Create free account
@@ -1384,6 +1386,8 @@ es: &es
   sign_in: Iniciar sesión
   signing_in: Iniciando sesión
   sign_in_with_microsoft: Iniciar sesión con Microsoft
+  unable_to_sign_in_with_microsoft_please_try_again: "No se pudo iniciar sesión con Microsoft. Inténtalo de nuevo."
+  your_microsoft_account_does_not_have_access_please_contact_your_administrator: "Tu cuenta de Microsoft no tiene acceso. Ponte en contacto con tu administrador."
   sign_in_with_google: Iniciar sesión con Google
   forgot_your_password_: ¿Olvidaste tu contraseña?
   create_free_account: Crear cuenta gratuita
@@ -2561,6 +2565,8 @@ it: &it
   sign_in: Accedi
   signing_in: Accesso in corso
   sign_in_with_microsoft: Accedi con Microsoft
+  unable_to_sign_in_with_microsoft_please_try_again: "Impossibile accedere con Microsoft. Riprova."
+  your_microsoft_account_does_not_have_access_please_contact_your_administrator: "Il tuo account Microsoft non ha accesso. Contatta l'amministratore."
   sign_in_with_google: Accedi con Google
   forgot_your_password_: Hai dimenticato la password?
   create_free_account: Crea un account gratuito
@@ -3724,6 +3730,8 @@ fr: &fr
   sign_in: Se connecter
   signing_in: Connexion en cours
   sign_in_with_microsoft: Se connecter avec Microsoft
+  unable_to_sign_in_with_microsoft_please_try_again: "Impossible de se connecter avec Microsoft. Veuillez réessayer."
+  your_microsoft_account_does_not_have_access_please_contact_your_administrator: "Votre compte Microsoft n'a pas accès. Veuillez contacter votre administrateur."
   sign_in_with_google: Se connecter avec Google
   forgot_your_password_: Mot de passe oublié ?
   create_free_account: Créer un compte gratuit
@@ -4897,6 +4905,8 @@ pt: &pt
   sign_in: Entrar
   signing_in: Entrando
   sign_in_with_microsoft: Entrar com Microsoft
+  unable_to_sign_in_with_microsoft_please_try_again: "Não foi possível entrar com a Microsoft. Tente novamente."
+  your_microsoft_account_does_not_have_access_please_contact_your_administrator: "Sua conta Microsoft não tem acesso. Entre em contato com o administrador."
   sign_in_with_google: Entrar com Google
   forgot_your_password_: Esqueceu sua senha?
   create_free_account: Criar conta gratuita
@@ -6073,6 +6083,8 @@ de: &de
   sign_in: Anmelden
   signing_in: Anmeldung
   sign_in_with_microsoft: Mit Microsoft anmelden
+  unable_to_sign_in_with_microsoft_please_try_again: "Die Anmeldung mit Microsoft ist fehlgeschlagen. Bitte versuchen Sie es erneut."
+  your_microsoft_account_does_not_have_access_please_contact_your_administrator: "Ihr Microsoft-Konto hat keinen Zugriff. Bitte wenden Sie sich an Ihren Administrator."
   sign_in_with_google: Mit Google anmelden
   forgot_your_password_: Passwort vergessen?
   create_free_account: Kostenloses Konto erstellen
@@ -7781,6 +7793,8 @@ nl: &nl
   sign_in: Inloggen
   signing_in: Bezig met inloggen
   sign_in_with_microsoft: Inloggen met Microsoft
+  unable_to_sign_in_with_microsoft_please_try_again: "Inloggen met Microsoft is mislukt. Probeer het opnieuw."
+  your_microsoft_account_does_not_have_access_please_contact_your_administrator: "Je Microsoft-account heeft geen toegang. Neem contact op met je beheerder."
   sign_in_with_google: Inloggen met Google
   forgot_your_password_: Wachtwoord vergeten?
   create_free_account: Gratis account aanmaken

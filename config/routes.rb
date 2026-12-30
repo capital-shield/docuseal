@@ -14,8 +14,8 @@ Rails.application.routes.draw do
   get 'up' => 'rails/health#show'
   get 'manifest' => 'pwa#manifest'
 
-  devise_for :users, path: '/', only: %i[sessions passwords],
-                     controllers: { sessions: 'sessions', passwords: 'passwords' }
+  devise_for :users, path: '/', only: [:sessions, :passwords, *(:omniauth_callbacks if EntraSso.enabled?)],
+                     controllers: { sessions: 'sessions', passwords: 'passwords', omniauth_callbacks: 'entra_sso' }
 
   devise_scope :user do
     resource :invitation, only: %i[update] do

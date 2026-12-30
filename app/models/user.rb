@@ -14,6 +14,7 @@
 #  current_sign_in_ip     :string
 #  email                  :string           not null
 #  encrypted_password     :string           not null
+#  entra_oid              :string
 #  failed_attempts        :integer          default(0), not null
 #  first_name             :string
 #  last_name              :string
@@ -39,6 +40,7 @@
 #  index_users_on_account_id            (account_id)
 #  index_users_on_created_at            (created_at)
 #  index_users_on_email                 (email) UNIQUE
+#  index_users_on_entra_oid             (entra_oid) UNIQUE
 #  index_users_on_reset_password_token  (reset_password_token) UNIQUE
 #  index_users_on_unlock_token          (unlock_token) UNIQUE
 #  index_users_on_uuid                  (uuid) UNIQUE
@@ -76,7 +78,8 @@ class User < ApplicationRecord
   has_many :encrypted_configs, dependent: :destroy, class_name: 'EncryptedUserConfig'
   has_many :email_messages, dependent: :destroy, foreign_key: :author_id, inverse_of: :author
 
-  devise :two_factor_authenticatable, :recoverable, :rememberable, :validatable, :trackable, :lockable
+  devise :two_factor_authenticatable, :recoverable, :rememberable, :validatable, :trackable, :lockable,
+         :omniauthable
 
   attribute :role, :string, default: ADMIN_ROLE
   attribute :uuid, :string, default: -> { SecureRandom.uuid }
@@ -99,8 +102,27 @@ class User < ApplicationRecord
     FULL_ACCESS_ROLES.include?(role)
   end
 
+  # Users linked to Entra can't sign in with a password, so that removing their access in Entra is enough.
+  # Unsetting the ENTRA_* environment variables restores password sign-in, e.g. to recover admin access.
+  def entra_only?
+    entra_oid? && EntraSso.enabled?
+  end
+
+  def valid_password?(...)
+    !entra_only? && super
+  end
+
+  # Failed password attempts must not block signing in with Entra.
+  def access_locked?
+    !entra_only? && super
+  end
+
+  def send_reset_password_instructions
+    super unless entra_only?
+  end
+
   def remember_me
-    true
+    !entra_only?
   end
 
   def sidekiq?
