@@ -7,6 +7,8 @@ module Docuseal
   PRODUCT_NAME = 'DocuSeal'
   DEFAULT_APP_URL = ENV.fetch('APP_URL', 'http://localhost:3000')
   GITHUB_URL = 'https://github.com/docusealco/docuseal'
+  # AGPL section 13: everyone using this modified version must be offered its source code.
+  SOURCE_CODE_URL = ENV['SOURCE_CODE_URL'].presence || 'https://github.com/capital-shield/docuseal'
   DISCORD_URL = 'https://discord.gg/qygYCDGck9'
   TWITTER_URL = 'https://twitter.com/docusealco'
   TWITTER_HANDLE = '@docusealco'
